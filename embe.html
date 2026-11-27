@@ -1,0 +1,1914 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHỦ DÀY - COLORFUL TRAVEL</title>
+
+<style>
+:root {
+    --pink:#ff2990;
+    --pink-light:#ffe0ef;
+    --purple:#7138e8;
+    --purple-dark:#49218f;
+    --cyan:#00bcd4;
+    --orange:#ff784b;
+    --yellow:#ffd447;
+    --green:#48b99b;
+    --dark:#28143f;
+    --cream:#fff9fc;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Times New Roman",serif;
+    scroll-behavior:smooth;
+}
+
+body {
+    background:var(--cream);
+    color:var(--dark);
+    line-height:1.8;
+    font-size:20px;
+    font-weight:600;
+    overflow-x:hidden;
+}
+
+img {
+    width:100%;
+    display:block;
+    object-fit:cover;
+}
+
+a {
+    text-decoration:none;
+    color:inherit;
+}
+
+button {
+    font-family:"Times New Roman",serif;
+    cursor:pointer;
+}
+
+/* MENU */
+
+header {
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    background:linear-gradient(100deg,#6025c9,#e52d91,#ff704b,#f4a62a);
+    box-shadow:0 8px 30px #6324b955;
+}
+
+.navbar {
+    max-width:1450px;
+    margin:auto;
+    padding:15px 30px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo {
+    color:#ffe58a;
+    font-size:35px;
+    font-weight:900;
+    line-height:1.1;
+    letter-spacing:2px;
+    text-shadow:2px 3px 8px #40156c;
+}
+
+.logo span {
+    display:block;
+    font-size:14px;
+    color:white;
+    letter-spacing:4px;
+    margin-top:6px;
+}
+
+.nav-links {
+    display:flex;
+    align-items:center;
+    gap:22px;
+    list-style:none;
+}
+
+.nav-links a {
+    color:white;
+    font-size:19px;
+    font-weight:900;
+    transition:.3s;
+    text-shadow:1px 2px 5px #65245d66;
+}
+
+.nav-links a:hover {
+    color:#ffe45e;
+    text-shadow:0 0 12px #ffe58a;
+}
+
+.menu-btn {
+    display:none;
+    border:none;
+    background:none;
+    color:white;
+    font-size:32px;
+}
+
+/* TRANG CHỦ */
+
+.hero {
+    min-height:850px;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    overflow:hidden;
+    padding:150px 20px 80px;
+}
+
+.hero::before {
+    content:"";
+    position:absolute;
+    inset:-10px;
+    background:
+        linear-gradient(120deg,
+        rgba(75,23,157,.78),
+        rgba(220,30,131,.65),
+        rgba(255,110,45,.62)),
+        url("idex/Phủ dày 1.jpg") center/cover;
+    filter:blur(1px);
+    transform:scale(1.04);
+    z-index:-1;
+}
+
+.hero-content {
+    max-width:1150px;
+    animation:appear 1.2s ease;
+}
+
+.hero-label {
+    display:inline-block;
+    padding:13px 32px;
+    border:2px solid white;
+    border-radius:50px;
+    color:#fff0a9;
+    background:#ffffff25;
+    backdrop-filter:blur(10px);
+    letter-spacing:3px;
+    font-size:21px;
+    margin-bottom:28px;
+    font-weight:900;
+}
+
+.hero h1 {
+    font-size:clamp(55px,8vw,105px);
+    color:white;
+    text-shadow:4px 5px 15px #35104f;
+    line-height:1.12;
+    margin-bottom:28px;
+    letter-spacing:2px;
+    font-weight:900;
+}
+
+.hero p {
+    font-size:27px;
+    max-width:900px;
+    margin:auto;
+    text-shadow:2px 3px 8px #281038;
+    font-weight:700;
+}
+
+.hero-buttons {
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.btn {
+    padding:17px 38px;
+    border-radius:50px;
+    font-size:23px;
+    font-weight:900;
+    transition:.3s;
+    display:inline-block;
+    box-shadow:0 8px 20px #43205255;
+}
+
+.btn-primary {
+    background:linear-gradient(110deg,#ffe17b,#ff9562);
+    color:#66345d;
+}
+
+.btn-secondary {
+    border:2px solid white;
+    color:white;
+    background:#ffffff22;
+    backdrop-filter:blur(8px);
+}
+
+.btn:hover {
+    transform:translateY(-7px) scale(1.05);
+}
+
+
+/* VIDEO */
+.video-section { background:linear-gradient(135deg,#fff0f6,#eee8ff,#e1faff); }
+.video-wrap { max-width:1100px; margin:auto; background:white; padding:18px; border-radius:30px; border:6px solid white; box-shadow:0 18px 45px #7542b744; }
+.video-wrap video { display:block; width:100%; max-height:650px; border-radius:22px; background:#28143f; }
+.video-caption { text-align:center; color:#765d78; margin-top:20px; font-size:21px; font-weight:700; }
+
+/* CÁC SECTION */
+
+.section {
+    padding:105px 7%;
+}
+
+.section-title {
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title small {
+    color:var(--pink);
+    font-size:21px;
+    letter-spacing:4px;
+    font-weight:900;
+}
+
+.section-title h2 {
+    font-size:clamp(40px,5vw,62px);
+    font-weight:900;
+    margin:15px 0;
+    line-height:1.2;
+    background:linear-gradient(90deg,#ed258d,#8139e8,#00afc7,#ff7a42);
+    background-clip:text;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.section-title p {
+    color:#765d78;
+    font-size:22px;
+    font-weight:700;
+}
+
+.ornament {
+    width:160px;
+    height:8px;
+    border-radius:20px;
+    background:linear-gradient(90deg,#ff70a8,#a17bf2,#40cde0,#ffbd55);
+    margin:18px auto;
+    box-shadow:0 4px 12px #c65cb855;
+}
+
+/* GIỚI THIỆU */
+
+.intro {
+    background:
+        radial-gradient(circle at 5% 10%,#ffd9ed 0,transparent 30%),
+        radial-gradient(circle at 95% 90%,#d9f6ff 0,transparent 30%),
+        #fffafd;
+}
+
+.intro-grid {
+    max-width:1250px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:65px;
+    align-items:center;
+}
+
+.intro-image img {
+    height:510px;
+    border-radius:30px;
+    border:7px solid white;
+    box-shadow:12px 12px 0 #ff77b4,22px 22px 40px #a66ad055;
+    transition:.5s;
+}
+
+.intro-image img:hover {
+    transform:scale(1.03);
+}
+
+.intro-text h3 {
+    color:#a04bc2;
+    font-size:39px;
+    font-weight:900;
+    line-height:1.3;
+    margin-bottom:20px;
+}
+
+.intro-text p {
+    font-size:21px;
+    font-weight:600;
+    text-align:justify;
+    margin-bottom:17px;
+}
+
+.info-tag {
+    display:inline-block;
+    background:linear-gradient(120deg,#ffe0ef,#eadfff);
+    color:#9346a8;
+    padding:13px 25px;
+    border-radius:30px;
+    margin-top:12px;
+    font-size:20px;
+    font-weight:900;
+    box-shadow:0 5px 20px #e65caa33;
+}
+
+/* ĐỊA ĐIỂM */
+
+.places {
+    background:linear-gradient(180deg,#fffafd,#f2f0ff);
+}
+
+.place-grid {
+    max-width:1300px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:32px;
+}
+
+.place-card {
+    background:white;
+    border-radius:30px;
+    overflow:hidden;
+    border:2px solid white;
+    border-bottom:9px solid #ed78ae;
+    box-shadow:0 15px 35px #8149a522;
+    transition:.4s;
+}
+
+.place-card:nth-child(2) {border-bottom-color:#9b7aef;}
+.place-card:nth-child(3) {border-bottom-color:#45c9d9;}
+.place-card:nth-child(4) {border-bottom-color:#ff9a6c;}
+.place-card:nth-child(5) {border-bottom-color:#ffca5e;}
+.place-card:nth-child(6) {border-bottom-color:#68c8a6;}
+
+.place-card img {
+    height:290px;
+    transition:.5s;
+}
+
+.place-card:hover img {
+    transform:scale(1.1);
+}
+
+.place-card:hover {
+    transform:translateY(-14px) scale(1.02);
+    box-shadow:0 20px 40px #a85a9a44;
+}
+
+.place-content {
+    padding:28px;
+}
+
+.place-content h3 {
+    color:#9b4cc0;
+    font-size:32px;
+    font-weight:900;
+    margin-bottom:12px;
+    line-height:1.3;
+}
+
+.place-content p {
+    font-size:19px;
+    font-weight:600;
+    text-align:justify;
+}
+
+/* VĂN HÓA */
+
+.culture {
+    background:
+        linear-gradient(125deg,
+        rgba(78,31,170,.94),
+        rgba(211,35,133,.91),
+        rgba(244,105,71,.88)),
+        url("idex/Phủ dày 3.jpg") center/cover fixed;
+    color:white;
+}
+
+.culture .section-title h2,
+.culture .section-title p,
+.culture .section-title small {
+    color:white;
+    -webkit-text-fill-color:white;
+}
+
+.culture-grid {
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+}
+
+.culture-box {
+    padding:0 0 30px;
+    border:2px solid #ffffff80;
+    border-radius:30px;
+    background:#ffffff20;
+    backdrop-filter:blur(12px);
+    text-align:center;
+    transition:.4s;
+    box-shadow:0 15px 35px #3b165744;
+    overflow:hidden;
+}
+
+.culture-box:hover {
+    background:#ffffff40;
+    transform:translateY(-10px);
+}
+
+.culture-photo {
+    width:100%;
+    height:230px;
+    object-fit:cover;
+    border-bottom:4px solid #ffe18a;
+    transition:.5s;
+}
+
+.culture-box:hover .culture-photo {
+    transform:scale(1.05);
+}
+
+.culture-icon {
+    font-size:55px;
+    color:#ffe18a;
+    font-weight:900;
+    margin-top:15px;
+}
+
+.culture-box h3 {
+    color:#ffe18a;
+    font-size:29px;
+    font-weight:900;
+    margin:12px 20px;
+}
+
+.culture-box p {
+    font-size:19px;
+    font-weight:600;
+    padding:0 25px;
+}
+
+/* LỊCH TRÌNH */
+
+.itinerary {
+    background:
+        radial-gradient(circle at 0% 0%,#ffe1ed,transparent 35%),
+        radial-gradient(circle at 100% 100%,#d8f4ff,transparent 35%),
+        #fff9f1;
+}
+
+.day-container {
+    max-width:1050px;
+    margin:auto;
+}
+
+.day-title {
+    background:linear-gradient(100deg,#ed258d,#9864e7,#45bfd4,#ff965a);
+    color:white;
+    padding:23px 30px;
+    border-radius:22px;
+    font-size:29px;
+    font-weight:900;
+    margin:35px 0 25px;
+    box-shadow:0 10px 30px #9954c555;
+}
+
+.timeline {
+    border-left:6px solid #d48ae8;
+    margin-left:15px;
+    padding-left:35px;
+}
+
+.timeline-item {
+    position:relative;
+    background:white;
+    padding:27px 30px;
+    border-radius:22px;
+    margin-bottom:22px;
+    border:2px solid #f2d9ef;
+    box-shadow:0 8px 25px #b35c9820;
+    transition:.3s;
+}
+
+.timeline-item:hover {
+    transform:translateX(10px);
+    box-shadow:0 12px 30px #b35c9840;
+}
+
+.timeline-item::before {
+    content:"";
+    position:absolute;
+    width:19px;
+    height:19px;
+    background:#ed579e;
+    border:5px solid #ffe18a;
+    border-radius:50%;
+    left:-47px;
+    top:28px;
+}
+
+.timeline-item strong {
+    color:#a04bc2;
+    font-size:25px;
+    font-weight:900;
+}
+
+.timeline-item p {
+    font-size:20px;
+    font-weight:600;
+}
+
+/* DỊCH VỤ */
+
+.services {
+    background:
+        radial-gradient(circle at 90% 10%,#ffe2ed,transparent 30%),
+        #f7fbff;
+}
+
+.service-photo-strip {
+    max-width:1250px;
+    margin:0 auto 38px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.service-photo-item {
+    position:relative;
+    overflow:hidden;
+    height:250px;
+    border-radius:24px;
+    border:6px solid white;
+    box-shadow:0 12px 30px #9b5aa333;
+}
+
+.service-photo-item img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .5s;
+}
+
+.service-photo-item:hover img {
+    transform:scale(1.08);
+}
+
+.service-photo-item span {
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    padding:35px 14px 13px;
+    color:white;
+    font-size:20px;
+    font-weight:900;
+    text-align:center;
+    background:linear-gradient(transparent,#28143fdd);
+}
+
+.service-grid {
+    max-width:1250px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+}
+
+.service-card {
+    background:white;
+    padding:35px;
+    border-radius:28px;
+    border:1px solid #f2d8ef;
+    border-top:9px solid #ed78ae;
+    box-shadow:0 10px 30px #9b5aa322;
+    transition:.4s;
+}
+
+.service-card:nth-child(2) {border-top-color:#9b7aef;}
+.service-card:nth-child(3) {border-top-color:#45c9d9;}
+.service-card:nth-child(4) {border-top-color:#ff9a6c;}
+.service-card:nth-child(5) {border-top-color:#ffca5e;}
+.service-card:nth-child(6) {border-top-color:#68c8a6;}
+
+.service-card:hover {
+    transform:translateY(-12px);
+    box-shadow:0 18px 35px #9b5aa344;
+}
+
+.service-card h3 {
+    color:#9454c8;
+    font-size:31px;
+    font-weight:900;
+    margin-bottom:15px;
+}
+
+.service-card p {
+    font-size:20px;
+    font-weight:600;
+}
+
+.service-card .icon {
+    font-size:60px;
+    margin-bottom:12px;
+}
+
+/* DỰ TOÁN */
+
+.budget {
+    background:linear-gradient(135deg,#f9e6ff,#e0f8ff,#fff0e2);
+}
+
+.budget-wrap {
+    max-width:1150px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+    align-items:start;
+}
+
+.calculator,
+.result {
+    padding:38px;
+    background:white;
+    border-radius:30px;
+    border:2px solid #efd9f5;
+    box-shadow:0 15px 40px #9b5aa333;
+}
+
+.calculator h3,
+.result h3 {
+    color:#a04bc2;
+    font-size:34px;
+    font-weight:900;
+    margin-bottom:25px;
+}
+
+.form-group {
+    margin-bottom:20px;
+}
+
+.form-group label {
+    display:block;
+    font-size:21px;
+    margin-bottom:8px;
+    font-weight:900;
+}
+
+.form-group input {
+    width:100%;
+    padding:17px;
+    border:3px solid #eadcf4;
+    border-radius:16px;
+    background:#fffaff;
+    font-size:22px;
+    font-weight:700;
+    outline:none;
+}
+
+.form-group input:focus {
+    border-color:#b47be8;
+    box-shadow:0 0 0 5px #b47be822;
+}
+
+.calculate-btn {
+    width:100%;
+    background:linear-gradient(100deg,#ff2990,#8538e8,#00bcd4);
+    color:white;
+    padding:21px;
+    border:none;
+    border-radius:50px;
+    font-size:25px;
+    font-weight:900;
+    box-shadow:0 10px 30px #a64dc566;
+    transition:.3s;
+}
+
+.calculate-btn:hover {
+    transform:translateY(-5px);
+    filter:brightness(.95);
+}
+
+.result-line {
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    padding:17px 0;
+    border-bottom:1px dashed #ddcba8;
+    font-size:20px;
+    font-weight:700;
+}
+
+.result-line strong {
+    text-align:right;
+    font-size:21px;
+    font-weight:900;
+}
+
+.total {
+    color:#d74e9a;
+    font-size:25px;
+    font-weight:900;
+    border-bottom:none;
+    margin-top:10px;
+}
+
+.total strong {
+    font-size:25px;
+}
+
+.per-person {
+    background:linear-gradient(120deg,#ffd7eb,#e2d5ff,#c9f6ff);
+    padding:25px;
+    text-align:center;
+    border-radius:22px;
+    margin-top:18px;
+    font-size:23px;
+    font-weight:900;
+}
+
+.per-person strong {
+    display:block;
+    font-size:36px;
+    color:#d74e9a;
+    font-weight:900;
+}
+
+.note {
+    margin-top:20px;
+    font-size:16px;
+    color:#806d5e;
+    font-style:italic;
+}
+
+/* BẢN ĐỒ */
+
+.map-section {
+    background:#fffafd;
+}
+
+.map-box {
+    max-width:1150px;
+    margin:auto;
+    border:8px solid white;
+    border-radius:32px;
+    overflow:hidden;
+    box-shadow:0 18px 45px #7542b744;
+}
+
+.map-box iframe {
+    width:100%;
+    height:520px;
+    border:0;
+}
+
+/* THƯ VIỆN ẢNH */
+
+.gallery {
+    background:linear-gradient(135deg,#fff0f6,#eee8ff,#e1faff);
+}
+
+.gallery-grid {
+    max-width:1250px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+}
+
+.gallery-grid img {
+    height:260px;
+    border:6px solid white;
+    border-radius:25px;
+    box-shadow:0 10px 25px #8149a533;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.gallery-grid img:hover {
+    transform:scale(1.07) rotate(-1deg);
+    box-shadow:0 15px 35px #9b5aa355;
+}
+
+/* LƯU Ý */
+
+.tips {
+    background:linear-gradient(130deg,#7350c9,#d74d9e,#f48b80);
+    color:white;
+}
+
+.tips .section-title h2,
+.tips .section-title p,
+.tips .section-title small {
+    color:white;
+    -webkit-text-fill-color:white;
+}
+
+.tips-list {
+    max-width:1000px;
+    margin:auto;
+    background:#ffffff20;
+    backdrop-filter:blur(12px);
+    border:2px solid #ffffff70;
+    padding:45px 55px;
+    border-radius:30px;
+    box-shadow:0 15px 35px #46176a44;
+}
+
+.tips-list li {
+    font-size:22px;
+    font-weight:700;
+    margin:20px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background:linear-gradient(120deg,#6841ad,#a743a0,#e34e8e);
+    color:white;
+    text-align:center;
+    padding:65px 25px;
+}
+
+footer h2 {
+    color:#ffe18a;
+    font-size:43px;
+    font-weight:900;
+    margin-bottom:15px;
+}
+
+footer p {
+    font-size:21px;
+    font-weight:700;
+}
+
+.footer-line {
+    width:120px;
+    height:5px;
+    background:#ffe18a;
+    margin:22px auto;
+    border-radius:10px;
+}
+
+/* NÚT LÊN ĐẦU */
+
+.back-top {
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    background:linear-gradient(135deg,#ff70a8,#a17bf2);
+    color:white;
+    border:3px solid white;
+    border-radius:50%;
+    width:65px;
+    height:65px;
+    font-size:35px;
+    font-weight:900;
+    box-shadow:0 8px 25px #9656bf88;
+    display:none;
+    z-index:999;
+    transition:.3s;
+}
+
+.back-top:hover {
+    transform:translateY(-7px);
+}
+
+/* HIỆU ỨNG */
+
+@keyframes appear {
+    from {
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.reveal {
+    opacity:0;
+    transform:translateY(35px);
+    transition:.8s;
+}
+
+.reveal.show {
+    animation:popIn .7s ease both;
+}
+
+@keyframes popIn {
+    from {
+        opacity:0;
+        transform:translateY(35px) scale(.96);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+
+/* VIDEO MỞ ĐẦU / KẾT THÚC */
+.video-overlay { position:fixed; inset:0; z-index:2000; background:#12091e; display:flex; align-items:center; justify-content:center; }
+.video-overlay video { width:100%; height:100%; object-fit:contain; background:#12091e; }
+.overlay-start { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); padding:18px 30px; border:3px solid white; border-radius:50px; background:linear-gradient(110deg,#ffe17b,#ff9562); color:#66345d; font-size:24px; font-weight:900; box-shadow:0 8px 24px #0006; z-index:5; }
+.overlay-start:hover { filter:brightness(1.08); }
+.overlay-skip { position:absolute; right:24px; bottom:24px; padding:13px 24px; border:2px solid white; border-radius:40px; background:#ffffff30; color:white; font-size:18px; font-weight:900; backdrop-filter:blur(8px); }
+.overlay-skip:hover { background:#ffffff55; }
+#endVideoOverlay { display:none; }
+
+/* RESPONSIVE */
+
+@media(max-width:1100px) {
+    .nav-links {gap:12px;}
+    .nav-links a {font-size:16px;}
+    .logo {font-size:29px;}
+}
+
+@media(max-width:900px) {
+    .menu-btn {display:block;}
+
+    .nav-links {
+        display:none;
+        position:absolute;
+        top:75px;
+        left:0;
+        width:100%;
+        background:linear-gradient(120deg,#8c55d9,#e64f9c);
+        flex-direction:column;
+        padding:25px;
+        gap:17px;
+    }
+
+    .nav-links.active {display:flex;}
+
+    .intro-grid,
+    .budget-wrap {
+        grid-template-columns:1fr;
+    }
+
+    .place-grid,
+    .culture-grid,
+    .service-grid,
+    .service-photo-strip {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px) {
+    .section {padding:75px 5%;}
+    .hero {min-height:680px;}
+    .hero h1 {font-size:45px;}
+    .hero p {font-size:21px;}
+    .hero-label {font-size:15px;letter-spacing:1px;}
+
+    .section-title h2 {font-size:37px;}
+    .section-title small {font-size:16px;}
+    .section-title p {font-size:18px;}
+
+    .place-grid,
+    .culture-grid,
+    .service-grid,
+    .service-photo-strip {
+        grid-template-columns:1fr;
+    }
+
+    .intro-image img {height:300px;}
+    .intro-text h3 {font-size:30px;}
+    .gallery-grid img {height:180px;}
+
+    .service-photo-item {height:210px;}
+    .culture-photo {height:210px;}
+
+    .calculator,
+    .result {padding:22px;}
+
+    .tips-list {padding:25px;}
+    .day-title {font-size:20px;}
+    .timeline-item {padding:20px;}
+    .timeline-item strong {font-size:21px;}
+    .map-box iframe {height:350px;}
+    footer h2 {font-size:32px;}
+    .per-person strong {font-size:28px;}
+}
+</style>
+</head>
+
+<body>
+<!-- VIDEO MỞ ĐẦU -->
+<div id="introVideoOverlay" class="video-overlay">
+  <video id="introVideo" playsinline>
+    <source src="idex/mở đầu.mp4" type="video/mp4">
+  </video>
+  <button id="introPlayButton" class="overlay-start" onclick="startIntroVideo()">▶ PHÁT VIDEO (BẬT ÂM THANH)</button>
+  <button class="overlay-skip" onclick="closeIntroVideo()">Bỏ qua video ⏭</button>
+</div>
+
+
+<!-- MENU -->
+
+<header>
+<nav class="navbar">
+
+    <a href="#home" class="logo">
+        PHỦ DÀY
+        <span>COLORFUL TRAVEL</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#intro">Giới thiệu</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#places">Điểm đến</a></li>
+        <li><a href="#culture">Văn hóa</a></li>
+        <li><a href="#itinerary">Lịch trình</a></li>
+        <li><a href="#services">Dịch vụ</a></li>
+        <li><a href="#budget">Chi phí</a></li>
+        <li><a href="#gallery">Thư viện</a></li>
+    </ul>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+</nav>
+</header>
+
+<!-- TRANG CHỦ -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <div class="hero-label">
+            KHÁM PHÁ DI SẢN VĂN HÓA VIỆT NAM
+        </div>
+
+        <h1>HÀNH TRÌNH<br>VỀ VỚI PHỦ DÀY</h1>
+
+        <p>
+            Một hành trình khám phá không gian văn hóa tâm linh
+            đặc sắc, tìm hiểu tín ngưỡng thờ Mẫu và những giá trị
+            truyền thống được lưu giữ qua nhiều thế hệ.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#intro" class="btn btn-primary">KHÁM PHÁ NGAY</a>
+            <a href="#itinerary" class="btn btn-secondary">XEM LỊCH TRÌNH</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- VIDEO -->
+<section class="section video-section" id="video">
+    <div class="section-title">
+        <small>VIDEO GIỚI THIỆU</small>
+        <h2>HÀNH TRÌNH KHÁM PHÁ PHỦ DÀY</h2>
+        <div class="ornament"></div>
+        <p>Cùng nhìn lại vẻ đẹp văn hóa và kiến trúc của Phủ Dày</p>
+    </div>
+    <div class="video-wrap reveal">
+        <video controls preload="metadata" poster="idex/Phủ dày 1.jpg">
+            <source src="idex/1.mp4" type="video/mp4">
+            Trình duyệt của bạn không hỗ trợ phát video.
+        </video>
+        <p class="video-caption">Video khám phá Phủ Dày</p>
+    </div>
+</section>
+
+<!-- GIỚI THIỆU -->
+
+<section class="section intro" id="intro">
+
+    <div class="section-title">
+        <small>ĐIỂM ĐẾN VĂN HÓA</small>
+        <h2>GIỚI THIỆU VỀ PHỦ DÀY</h2>
+        <div class="ornament"></div>
+        <p>Nơi lưu giữ những giá trị văn hóa và tín ngưỡng truyền thống</p>
+    </div>
+
+    <div class="intro-grid reveal">
+
+        <div class="intro-image">
+            <img src="idex/Phủ dày 5.jpg" alt="Phủ Dày">
+        </div>
+
+        <div class="intro-text">
+            <h3>VÙNG ĐẤT CỦA TÍN NGƯỠNG THỜ MẪU</h3>
+
+            <p>
+                Phủ Dày là quần thể di tích lịch sử - văn hóa
+                gắn liền với tín ngưỡng thờ Mẫu Tam phủ của người Việt
+                và sự tích Thánh Mẫu Liễu Hạnh.
+            </p>
+
+            <p>
+                Nơi đây nổi bật với những công trình kiến trúc
+                truyền thống, không gian thờ tự trang nghiêm
+                và các hoạt động văn hóa dân gian đặc sắc.
+            </p>
+
+            <p>
+                Đến với Phủ Dày, du khách không chỉ tham quan
+                di tích mà còn có cơ hội tìm hiểu về lịch sử,
+                phong tục, nghệ thuật và đời sống tinh thần
+                của người Việt.
+            </p>
+
+            <span class="info-tag">
+                KHÔNG GIAN VĂN HÓA TÍN NGƯỠNG ĐẶC SẮC
+            </span>
+        </div>
+
+    </div>
+</section>
+
+<!-- ĐIỂM THAM QUAN -->
+
+<section class="section places" id="places">
+
+    <div class="section-title">
+        <small>NHỮNG ĐIỂM KHÔNG THỂ BỎ LỠ</small>
+        <h2>KHÁM PHÁ QUẦN THỂ PHỦ DÀY</h2>
+        <div class="ornament"></div>
+        <p>Mỗi công trình mang một dấu ấn kiến trúc và văn hóa riêng</p>
+    </div>
+
+    <div class="place-grid">
+
+        <div class="place-card reveal">
+            <img src="idex/phủ tiên hương.jpg" alt="Phủ Tiên Hương">
+            <div class="place-content">
+                <h3>PHỦ TIÊN HƯƠNG</h3>
+                <p>
+                    Một trong những công trình tiêu biểu của quần thể
+                    Phủ Dày, gắn với việc thờ Thánh Mẫu Liễu Hạnh.
+                    Công trình nổi bật với kiến trúc truyền thống
+                    và không gian thờ tự trang nghiêm.
+                </p>
+            </div>
+        </div>
+
+        <div class="place-card reveal">
+            <img src="idex/Phủ dày 4.jpg" alt="Phủ Vân Cát">
+            <div class="place-content">
+                <h3>PHỦ VÂN CÁT</h3>
+                <p>
+                    Là một địa điểm quan trọng trong quần thể di tích,
+                    gắn với tín ngưỡng thờ Mẫu. Nơi đây thu hút du khách
+                    bởi kiến trúc cổ kính và giá trị văn hóa đặc sắc.
+                </p>
+            </div>
+        </div>
+
+        <div class="place-card reveal">
+            <img src="idex/Phủ dày 6.jpg" alt="Kiến trúc Phủ Dày">
+            <div class="place-content">
+                <h3>KIẾN TRÚC TRUYỀN THỐNG</h3>
+                <p>
+                    Những mái đao cong, họa tiết trang trí truyền thống,
+                    cột trụ và các công trình thờ tự tạo nên nét
+                    đặc trưng của kiến trúc di tích.
+                </p>
+            </div>
+        </div>
+
+        <div class="place-card reveal">
+            <img src="idex/Phủ dày 2.jpg" alt="Công trình Phủ Dày">
+            <div class="place-content">
+                <h3>CÔNG TRÌNH THỜ TỰ</h3>
+                <p>
+                    Các công trình trong quần thể thể hiện sự
+                    kết hợp hài hòa giữa kiến trúc, cảnh quan
+                    và đời sống tín ngưỡng dân gian.
+                </p>
+            </div>
+        </div>
+
+        <div class="place-card reveal">
+            <img src="idex/Phủ dày 7.jpg" alt="Quần thể di tích">
+            <div class="place-content">
+                <h3>QUẦN THỂ DI TÍCH</h3>
+                <p>
+                    Hệ thống các công trình, đền phủ và cảnh quan
+                    góp phần tạo nên không gian văn hóa tâm linh
+                    có giá trị của địa phương.
+                </p>
+            </div>
+        </div>
+
+        <div class="place-card reveal">
+            <img src="idex/Phủ dày 8.jpg" alt="Hoạt động văn hóa">
+            <div class="place-content">
+                <h3>HOẠT ĐỘNG VĂN HÓA</h3>
+                <p>
+                    Những hoạt động tín ngưỡng và sinh hoạt văn hóa
+                    dân gian góp phần gìn giữ, phát huy bản sắc
+                    văn hóa truyền thống.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- VĂN HÓA -->
+
+<section class="section culture" id="culture">
+
+    <div class="section-title">
+        <small>GIÁ TRỊ TRUYỀN THỐNG</small>
+        <h2>TÌM HIỂU VĂN HÓA PHỦ DÀY</h2>
+        <div class="ornament"></div>
+        <p>Những giá trị làm nên sức hấp dẫn của vùng đất Phủ Dày</p>
+    </div>
+
+    <div class="culture-grid">
+
+        <div class="culture-box reveal">
+            <img class="culture-photo" src="idex/phủ dày 9.jpg"
+                 alt="Hình ảnh văn hóa Phủ Dày">
+            <div class="culture-icon">✦</div>
+            <h3>THÁNH MẪU LIỄU HẠNH</h3>
+            <p>
+                Tìm hiểu truyền thuyết và vai trò của Thánh Mẫu
+                Liễu Hạnh trong đời sống tín ngưỡng dân gian Việt Nam.
+            </p>
+        </div>
+
+        <div class="culture-box reveal">
+            <img class="culture-photo" src="idex/phủ dày 11.jpg"
+                 alt="Không gian văn hóa Phủ Dày">
+            <div class="culture-icon">✿</div>
+            <p>
+                Tìm hiểu truyền thuyết và vai trò của Thánh Mẫu
+                Liễu Hạnh trong đời sống tín ngưỡng dân gian Việt Nam.
+            </p>
+        </div>
+
+        <div class="culture-box reveal">
+            <img class="culture-photo" src="idex/phủ dày 11.jpg"
+                 alt="Không gian văn hóa Phủ Dày">
+            <div class="culture-icon">✿</div>
+            <h3>TÍN NGƯỠNG THỜ MẪU</h3>
+            <p>
+                Khám phá tín ngưỡng thờ Mẫu Tam phủ,
+                một di sản văn hóa phi vật thể đại diện của nhân loại.
+            </p>
+        </div>
+
+        <div class="culture-box reveal">
+            <img class="culture-photo" src="idex/phủ dày 12.jpg"
+                 alt="Hoạt động văn hóa Phủ Dày">
+            <div class="culture-icon">❖</div>
+            <h3>LỄ HỘI PHỦ DÀY</h3>
+            <p>
+                Tìm hiểu các hoạt động lễ hội truyền thống,
+                góp phần bảo tồn và phát huy giá trị văn hóa địa phương.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- LỊCH TRÌNH -->
+
+<section class="section itinerary" id="itinerary">
+
+    <div class="section-title">
+        <small>CHƯƠNG TRÌNH TOUR</small>
+        <h2>LỊCH TRÌNH 2 NGÀY 1 ĐÊM</h2>
+        <div class="ornament"></div>
+        <p>Hành trình tham quan dành cho đoàn 20 khách</p>
+    </div>
+
+    <div class="day-container">
+
+        <div class="day-title">
+            NGÀY 1: KHỞI HÀNH – KHÁM PHÁ PHỦ DÀY
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item reveal">
+                <strong>06:30 – 07:00 | TẬP TRUNG VÀ KHỞI HÀNH</strong>
+                <p>
+                    Đoàn tập trung tại điểm hẹn, điểm danh,
+                    ổn định chỗ ngồi và bắt đầu hành trình
+                    đến khu di tích Phủ Dày.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <strong>09:00 – 11:30 | THAM QUAN PHỦ TIÊN HƯƠNG</strong>
+                <p>
+                    Hướng dẫn viên giới thiệu lịch sử hình thành,
+                    kiến trúc và những câu chuyện văn hóa gắn với
+                    Thánh Mẫu Liễu Hạnh.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <strong>11:30 – 13:30 | ĂN TRƯA VÀ NGHỈ NGƠI</strong>
+                <p>
+                    Đoàn dùng bữa tại nhà hàng địa phương,
+                    thưởng thức các món ăn đặc sản vùng Ninh Bình.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <strong>13:30 – 16:30 | THAM QUAN PHỦ VÂN CÁT</strong>
+                <p>
+                    Tiếp tục tìm hiểu các công trình trong quần thể,
+                    quan sát kiến trúc và tìm hiểu tín ngưỡng
+                    thờ Mẫu trong đời sống người Việt.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <strong>17:00 – 18:30 | NHẬN PHÒNG, NGHỈ NGƠI</strong>
+                <p>
+                    Đoàn di chuyển về cơ sở lưu trú,
+                    nhận phòng và nghỉ ngơi.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <strong>18:30 – 20:00 | ĂN TỐI</strong>
+                <p>
+                    Dùng bữa tối, giao lưu và tổng kết
+                    những hoạt động trong ngày đầu tiên.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="day-title">
+            NGÀY 2: TÌM HIỂU VĂN HÓA – TRỞ VỀ
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item reveal">
+                <strong>06:30 – 07:30 | ĂN SÁNG</strong>
+                <p>
+                    Đoàn ăn sáng tại nơi lưu trú,
+                    chuẩn bị cho hoạt động tham quan tiếp theo.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <strong>07:30 – 10:30 | TÌM HIỂU VĂN HÓA ĐỊA PHƯƠNG</strong>
+                <p>
+                    Tìm hiểu thêm về tín ngưỡng thờ Mẫu,
+                    các hoạt động lễ hội và giá trị văn hóa
+                    được lưu giữ tại địa phương.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <strong>10:30 – 11:30 | MUA SẮM ĐẶC SẢN</strong>
+                <p>
+                    Đoàn tự do mua quà lưu niệm,
+                    đặc sản địa phương và chụp ảnh.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <strong>11:30 – 13:00 | ĂN TRƯA VÀ TRẢ PHÒNG</strong>
+                <p>
+                    Đoàn dùng bữa trưa, thu dọn hành lý
+                    và làm thủ tục trả phòng.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <strong>13:00 – 16:00 | KHỞI HÀNH TRỞ VỀ</strong>
+                <p>
+                    Đoàn lên xe trở về điểm xuất phát.
+                    Kết thúc chương trình tham quan Phủ Dày 2 ngày 1 đêm.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- DỊCH VỤ -->
+
+<section class="section services" id="services">
+
+    <div class="section-title">
+        <small>THÔNG TIN TỔ CHỨC</small>
+        <h2>DỊCH VỤ TRONG CHUYẾN ĐI</h2>
+        <div class="ornament"></div>
+        <p>Các hạng mục cần chuẩn bị cho đoàn 20 khách</p>
+    </div>
+
+    <!-- ẢNH MINH HỌA DỊCH VỤ -->
+    <div class="service-photo-strip">
+
+        <div class="service-photo-item">
+            <img src="idex/Phủ dày 1.jpg" alt="Không gian tham quan Phủ Dày">
+            <span>KHÔNG GIAN THAM QUAN</span>
+        </div>
+
+        <div class="service-photo-item">
+            <img src="idex/phủ dày 13.jpg" alt="Quần thể di tích Phủ Dày">
+            <span>KHÁM PHÁ QUẦN THỂ DI TÍCH</span>
+        </div>
+
+        <div class="service-photo-item">
+            <img src="idex/phủ dày 20.jpg" alt="Cảnh quan Phủ Dày">
+            <span>CẢNH QUAN VÀ KIẾN TRÚC</span>
+        </div>
+
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card reveal">
+            <div class="icon">🚌</div>
+            <h3>PHƯƠNG TIỆN DI CHUYỂN</h3>
+            <p>
+                Dự kiến thuê xe du lịch 29 chỗ,
+                có điều hòa, ghế ngồi thoải mái,
+                phục vụ đoàn trong suốt hành trình.
+                Nhà xe cần được xác nhận trước khi đặt.
+            </p>
+        </div>
+
+        <div class="service-card reveal">
+            <div class="icon">🏨</div>
+            <h3>LƯU TRÚ</h3>
+            <p>
+                Dự kiến bố trí khách sạn hoặc nhà nghỉ
+                tại khu vực thuận tiện di chuyển đến
+                các điểm tham quan. Cần liên hệ xác nhận
+                phòng và giá trước chuyến đi.
+            </p>
+        </div>
+
+        <div class="service-card reveal">
+            <div class="icon">🍲</div>
+            <h3>ĂN UỐNG</h3>
+            <p>
+                Dự kiến bố trí các bữa ăn tại nhà hàng
+                địa phương. Thực đơn có thể gồm các món
+                đặc sản Ninh Bình và món ăn phù hợp
+                với nhu cầu của đoàn.
+            </p>
+        </div>
+
+        <div class="service-card reveal">
+            <div class="icon">🎤</div>
+            <h3>HƯỚNG DẪN VIÊN</h3>
+            <p>
+                Hướng dẫn viên phụ trách giới thiệu
+                lịch sử, văn hóa, quản lý thời gian
+                và hỗ trợ đoàn trong quá trình tham quan.
+            </p>
+        </div>
+
+        <div class="service-card reveal">
+            <div class="icon">🧴</div>
+            <h3>ĐỒ DÙNG CẦN THIẾT</h3>
+            <p>
+                Chuẩn bị nước uống, khăn giấy,
+                túi y tế cơ bản, danh sách thành viên
+                và các vật dụng cần thiết.
+            </p>
+        </div>
+
+        <div class="service-card reveal">
+            <div class="icon">📋</div>
+            <h3>TỔ CHỨC ĐOÀN</h3>
+            <p>
+                Phân công trưởng đoàn, người phụ trách
+                điểm danh, quản lý hành lý và liên hệ
+                với các đơn vị cung cấp dịch vụ.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CHI PHÍ -->
+
+<section class="section budget" id="budget">
+
+    <div class="section-title">
+        <small>CHI PHÍ DỰ KIẾN</small>
+        <h2>DỰ TOÁN KINH PHÍ CHUYẾN ĐI</h2>
+        <div class="ornament"></div>
+        <p>Công cụ tính chi phí linh hoạt theo số lượng khách</p>
+    </div>
+
+    <div class="budget-wrap">
+
+        <div class="calculator">
+
+            <h3>ĐIỀU CHỈNH CHI PHÍ</h3>
+
+            <div class="form-group">
+                <label>Số lượng khách</label>
+                <input type="number" id="guests" value="20" min="1">
+            </div>
+
+            <div class="form-group">
+                <label>Chi phí thuê xe (VNĐ)</label>
+                <input type="number" id="bus" value="6500000" min="0">
+            </div>
+
+            <div class="form-group">
+                <label>Chi phí lưu trú toàn đoàn (VNĐ)</label>
+                <input type="number" id="hotel" value="1800000" min="0">
+            </div>
+
+            <div class="form-group">
+                <label>Chi phí ăn uống / người (VNĐ)</label>
+                <input type="number" id="food" value="420000" min="0">
+            </div>
+
+            <div class="form-group">
+                <label>Tham quan, gửi xe / người (VNĐ)</label>
+                <input type="number" id="ticket" value="30000" min="0">
+            </div>
+
+            <div class="form-group">
+                <label>Nước uống và vật dụng / người (VNĐ)</label>
+                <input type="number" id="water" value="30000" min="0">
+            </div>
+
+            <div class="form-group">
+                <label>Hướng dẫn viên, tổ chức (VNĐ)</label>
+                <input type="number" id="guide" value="800000" min="0">
+            </div>
+
+            <div class="form-group">
+                <label>Dự phòng (%)</label>
+                <input type="number" id="reserve" value="5" min="0">
+            </div>
+
+            <button class="calculate-btn" onclick="calculate()">
+                ✨ TÍNH CHI PHÍ NGAY
+            </button>
+
+        </div>
+
+        <div class="result">
+
+            <h3>KẾT QUẢ DỰ TOÁN</h3>
+
+            <div class="result-line">
+                <span>Thuê xe</span>
+                <strong id="rBus">0</strong>
+            </div>
+
+            <div class="result-line">
+                <span>Lưu trú</span>
+                <strong id="rHotel">0</strong>
+            </div>
+
+            <div class="result-line">
+                <span>Ăn uống</span>
+                <strong id="rFood">0</strong>
+            </div>
+
+            <div class="result-line">
+                <span>Tham quan, gửi xe</span>
+                <strong id="rTicket">0</strong>
+            </div>
+
+            <div class="result-line">
+                <span>Nước uống, vật dụng</span>
+                <strong id="rWater">0</strong>
+            </div>
+
+            <div class="result-line">
+                <span>Hướng dẫn, tổ chức</span>
+                <strong id="rGuide">0</strong>
+            </div>
+
+            <div class="result-line">
+                <span>Dự phòng</span>
+                <strong id="rReserve">0</strong>
+            </div>
+
+            <div class="result-line total">
+                <span>TỔNG CHI PHÍ</span>
+                <strong id="rTotal">0</strong>
+            </div>
+
+            <div class="per-person">
+                CHI PHÍ DỰ KIẾN / KHÁCH
+                <strong id="rPerson">0 VNĐ</strong>
+            </div>
+
+            <p class="note">
+                Lưu ý: Các mức giá trên là số liệu giả định
+                để lập dự toán học tập, chưa phải báo giá của
+                nhà xe, khách sạn hoặc nhà hàng cụ thể.
+                Chi phí thực tế cần được xác nhận theo điểm
+                xuất phát, ngày đi và đơn vị cung cấp dịch vụ.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- BẢN ĐỒ -->
+
+<section class="section map-section">
+
+    <div class="section-title">
+        <small>ĐỊNH VỊ ĐIỂM ĐẾN</small>
+        <h2>BẢN ĐỒ PHỦ DÀY</h2>
+        <div class="ornament"></div>
+        <p>Tra cứu vị trí khu di tích trên bản đồ</p>
+    </div>
+
+    <div class="map-box">
+        <iframe
+            src="https://maps.google.com/maps?q=Ph%E1%BB%A7%20D%C3%A0y%20Nam%20%C4%90%E1%BB%8Bnh&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</section>
+
+<!-- THƯ VIỆN ẢNH -->
+
+<section class="section gallery" id="gallery">
+
+    <div class="section-title">
+        <small>HÌNH ẢNH THỰC TẾ</small>
+        <h2>THƯ VIỆN ẢNH PHỦ DÀY</h2>
+        <div class="ornament"></div>
+        <p>Một góc nhìn về vẻ đẹp kiến trúc và văn hóa Phủ Dày</p>
+    </div>
+
+    <div class="gallery-grid">
+        <img src="idex/Phủ dày 1.jpg" alt="Phủ Dày 1">
+        <img src="idex/Phủ dày 2.jpg" alt="Phủ Dày 2">
+        <img src="idex/Phủ dày 3.jpg" alt="Phủ Dày 3">
+        <img src="idex/Phủ dày 4.jpg" alt="Phủ Dày 4">
+        <img src="idex/Phủ dày 5.jpg" alt="Phủ Dày 5">
+        <img src="idex/Phủ dày 6.jpg" alt="Phủ Dày 6">
+        <img src="idex/Phủ dày 7.jpg" alt="Phủ Dày 7">
+        <img src="idex/Phủ dày 8.jpg" alt="Phủ Dày 8">
+        <img src="idex/phủ dày 9.jpg" alt="Phủ Dày 9">
+        <img src="idex/phủ dày 10.jpg" alt="Phủ Dày 10">
+        <img src="idex/phủ dày 11.jpg" alt="Phủ Dày 11">
+        <img src="idex/phủ dày 12.jpg" alt="Phủ Dày 12">
+        <img src="idex/phủ dày 13.jpg" alt="Phủ Dày 13">
+        <img src="idex/phủ dày 14.jpg" alt="Phủ Dày 14">
+        <img src="idex/phủ dày 15.jpg" alt="Phủ Dày 15">
+        <img src="idex/phủ dày 16.jpg" alt="Phủ Dày 16">
+        <img src="idex/phủ dày 17.jpg" alt="Phủ Dày 17">
+        <img src="idex/phủ dày 18.jpg" alt="Phủ Dày 18">
+        <img src="idex/phủ dày 19.jpg" alt="Phủ Dày 19">
+        <img src="idex/phủ dày 20.jpg" alt="Phủ Dày 20">
+        <img src="idex/phủ dày 22.jpg" alt="Phủ Dày 22">
+    </div>
+
+</section>
+
+<!-- LƯU Ý -->
+
+<section class="section tips">
+
+    <div class="section-title">
+        <small>CHUẨN BỊ CHO CHUYẾN ĐI</small>
+        <h2>MỘT SỐ LƯU Ý KHI THAM QUAN</h2>
+        <div class="ornament"></div>
+    </div>
+
+    <div class="tips-list">
+        <ul>
+            <li>
+                Lựa chọn trang phục lịch sự, phù hợp với
+                không gian di tích và nơi thờ tự.
+            </li>
+
+            <li>
+                Giữ gìn vệ sinh chung, không xả rác
+                trong khuôn viên di tích.
+            </li>
+
+            <li>
+                Tuân thủ hướng dẫn của ban quản lý
+                và hướng dẫn viên.
+            </li>
+
+            <li>
+                Không tự ý chạm vào hiện vật, đồ thờ
+                hoặc các công trình được bảo vệ.
+            </li>
+
+            <li>
+                Chủ động bảo quản tư trang cá nhân
+                và tuân thủ thời gian tập trung của đoàn.
+            </li>
+
+            <li>
+                Kiểm tra lại phương tiện, nơi lưu trú
+                và dịch vụ ăn uống trước ngày khởi hành.
+            </li>
+        </ul>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>PHỦ DÀY – HÀNH TRÌNH VĂN HÓA</h2>
+
+    <div class="footer-line"></div>
+
+    <p>
+        Khám phá vẻ đẹp di tích – Tìm hiểu giá trị truyền thống –
+        Trân trọng bản sắc văn hóa Việt Nam.
+    </p>
+
+    <p style="margin-top:15px;color:#ffe18a">
+        WEBSITE HỌC TẬP | TOUR DU LỊCH PHỦ DÀY
+    </p>
+
+<div style="margin-top:28px"><button class="btn btn-primary" onclick="playEndVideo()">▶ XEM VIDEO KẾT THÚC</button></div>
+</footer>
+<!-- VIDEO KẾT THÚC -->
+<div id="endVideoOverlay" class="video-overlay">
+  <video id="endVideo" playsinline>
+    <source src="idex/kết thúc.mp4" type="video/mp4">
+  </video>
+  <button class="overlay-skip" onclick="closeEndVideo()">Đóng video ✕</button>
+</div>
+
+<button class="back-top" id="backTop" onclick="goTop()">
+    ↑
+</button>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// VIDEO MỞ ĐẦU
+const introOverlay = document.getElementById('introVideoOverlay');
+const introVideo = document.getElementById('introVideo');
+const introPlayButton = document.getElementById('introPlayButton');
+function startIntroVideo(){
+  introVideo.muted = false;
+  introVideo.volume = 1;
+  introPlayButton.style.display = 'none';
+  introVideo.play().catch(()=>{
+    introPlayButton.style.display = 'block';
+    introPlayButton.textContent = '▶ NHẤN ĐỂ PHÁT VIDEO CÓ ÂM THANH';
+  });
+}
+function closeIntroVideo(){ introVideo.pause(); introOverlay.style.display='none'; }
+introVideo.addEventListener('ended', closeIntroVideo);
+introVideo.addEventListener('error', closeIntroVideo);
+
+// VIDEO KẾT THÚC (mở theo nút ở chân trang)
+const endOverlay = document.getElementById('endVideoOverlay');
+const endVideo = document.getElementById('endVideo');
+function playEndVideo(){ endOverlay.style.display='flex'; endVideo.currentTime=0; endVideo.play().catch(()=>{}); }
+function closeEndVideo(){ endVideo.pause(); endOverlay.style.display='none'; }
+endVideo.addEventListener('ended', closeEndVideo);
+
+
+// MENU ĐIỆN THOẠI
+
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("active");
+    });
+});
+
+// ĐỊNH DẠNG TIỀN
+
+function money(number) {
+    return Math.round(number).toLocaleString("vi-VN") + " VNĐ";
+}
+
+// TÍNH CHI PHÍ
+
+function calculate() {
+
+    const getValue = id => Math.max(
+        0,
+        Number(document.getElementById(id).value) || 0
+    );
+
+    const guests = Math.max(1, getValue("guests"));
+
+    const bus = getValue("bus");
+    const hotel = getValue("hotel");
+    const food = getValue("food") * guests;
+    const ticket = getValue("ticket") * guests;
+    const water = getValue("water") * guests;
+    const guide = getValue("guide");
+    const reserveRate = getValue("reserve");
+
+    const subtotal =
+        bus + hotel + food + ticket + water + guide;
+
+    const reserve = subtotal * reserveRate / 100;
+    const total = subtotal + reserve;
+    const person = total / guests;
+
+    document.getElementById("rBus").textContent = money(bus);
+    document.getElementById("rHotel").textContent = money(hotel);
+    document.getElementById("rFood").textContent = money(food);
+    document.getElementById("rTicket").textContent = money(ticket);
+    document.getElementById("rWater").textContent = money(water);
+    document.getElementById("rGuide").textContent = money(guide);
+    document.getElementById("rReserve").textContent = money(reserve);
+    document.getElementById("rTotal").textContent = money(total);
+    document.getElementById("rPerson").textContent = money(person);
+}
+
+// TỰ ĐỘNG TÍNH KHI MỞ TRANG
+
+calculate();
+
+// TỰ ĐỘNG CẬP NHẬT KHI THAY ĐỔI SỐ LIỆU
+
+document.querySelectorAll(".calculator input").forEach(input => {
+    input.addEventListener("input", calculate);
+});
+
+// HIỆU ỨNG CUỘN TRANG
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+}, {
+    threshold:0.12
+});
+
+document.querySelectorAll(".reveal").forEach(item => {
+    observer.observe(item);
+});
+
+// NÚT LÊN ĐẦU TRANG
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", () => {
+
+    backTop.style.display =
+        window.scrollY > 400 ? "block" : "none";
+
+});
+
+function goTop() {
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
